@@ -1,7 +1,7 @@
 # Heath Landers
 
 Developer in Wisconsin building internal tools, automation and AI agents.
-Ten years of turning manual, recurring work into software people use every
+Nine years of turning manual, recurring work into software people use every
 day — from lab order entry at Exact Sciences to train-dispatch tooling at
 RailRCS. Open to relocating anywhere in the US.
 
@@ -19,18 +19,21 @@ RailRCS. Open to relocating anywhere in the US.
   identification that sends low-confidence matches to a person.
   Laravel 11, PostgreSQL, Redis, Vue 3; 1,021 tests.
 
-- **[Construction platform](https://github.com/heathlanders/construction-platform)** —
-  multi-tenant construction management SaaS: TypeScript API, web and mobile
-  apps in one pnpm monorepo on Prisma/PostgreSQL, with blueprint PDF and OCR
-  parsing that reads title blocks into projects. Live at thejobsite.app;
-  ~960 API tests.
+- **[Wisconsin hospital prices](https://github.com/heathlanders/wi-hospital-prices)** —
+  payer rate variation across five Wisconsin hospitals from their CMS price
+  transparency files: 5.3 million rates loaded and checked in DuckDB with
+  Python, modeled in SQL, reported in Power BI; tests in CI.
+- **Construction platform** (private repo) — multi-tenant construction
+  management SaaS: TypeScript API, web and mobile apps in one pnpm monorepo on
+  Prisma/PostgreSQL, with blueprint PDF and OCR parsing that reads title blocks
+  into projects. In pre-launch testing as Estmora; ~960 API tests.
 
 ## Work
 
 - **RailRCS** — Full Stack Developer (contract), 2023–2026. Dispatching engine
   rules and forms, MySQL reporting, and automation that replaced a 3-hour
   nightly manual process while scaling from 20 to 55 clients.
-- **Exact Sciences** — Lab Order Entry → Systems Analyst, 2015–2022. Built the
+- **Exact Sciences** — Lab Order Entry → Systems Analyst, 2016–2022. Built the
   order-entry tools on top of Epic: validation that cut NPI errors 90%, an
   Availity API integration, Tableau productivity dashboards.
 
